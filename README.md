@@ -8,16 +8,31 @@ Trabalho com engenharia de software. Crio sites, sistemas, aplicativos e automa�
 - 🚀 **Landing pages** para eventos, campanhas e captação de contatos
 - 🤖 **Automações com IA**, com n8n e Python, para reduzir tarefas repetitivas
 - 🖥️ **Sistemas web** para organizar processos e informações
-- 📱 **Aplicativos** pensados para o uso no celular
+- 📱 **Aplicativos** para celular, com React Native, Expo e Supabase
 - 📝 **Formulários e páginas interativas**, com validação e mensagens claras
+
+## Projeto em destaque
+
+### 📱 Meu Grupofarma
+
+Aplicativo para iPhone, iPad e Android que reúne materiais, ofertas, treinamentos e informações do Grupo Farma para as farmácias associadas.
+
+- **Fácil de usar:** letras e botões grandes, alto contraste e ajuda em todas as telas
+- **Recursos:** login com biometria, notificações, calendário e certificados em PDF
+- **Tecnologias:** React Native, Expo, TypeScript e Supabase
+
+*Projeto privado: o código não é público.*
 
 ## Tecnologias
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native_%28Expo%29-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
 
 ## Áreas de atuação
 
