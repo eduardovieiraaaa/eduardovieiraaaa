@@ -29,6 +29,15 @@ Aplicativo para iPhone, iPad e Android que reúne materiais, ofertas, treinament
 
 *Aplicativo privado: o código não é público.*
 
+### 🖥️ Painel administrativo do Meu Grupofarma
+
+Sistema web em que a equipe do Grupo Farma gerencia o conteúdo do aplicativo e acompanha o uso pelas farmácias associadas.
+
+- **Gestão por área:** marketing, comercial, trade, consultoria e financeiro
+- **Acompanhamento:** resumo com notícias mais lidas, interesse nas ofertas e treinamentos concluídos
+
+*Sistema interno: acesso restrito à equipe.*
+
 ## Tecnologias
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
