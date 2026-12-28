@@ -11,7 +11,13 @@ Trabalho com engenharia de software. Crio sites, sistemas, aplicativos e automa�
 - 📱 **Aplicativos** para celular, com React Native, Expo e Supabase
 - 📝 **Formulários e páginas interativas**, com validação e mensagens claras
 
-## Projeto em destaque
+## Projetos em destaque
+
+### 🌐 Site do GrupoFarma
+
+Site institucional da rede associativista de farmácias independentes, com apresentação das soluções, números da rede, área do associado e caminho para novas farmácias se associarem.
+
+🔗 [grupofarma.com.br](https://grupofarma.com.br/)
 
 ### 📱 Meu Grupofarma
 
@@ -21,7 +27,7 @@ Aplicativo para iPhone, iPad e Android que reúne materiais, ofertas, treinament
 - **Recursos:** login com biometria, notificações, calendário e certificados em PDF
 - **Tecnologias:** React Native, Expo, TypeScript e Supabase
 
-*Projeto privado: o código não é público.*
+*Aplicativo privado: o código não é público.*
 
 ## Tecnologias
 
